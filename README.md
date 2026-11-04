@@ -142,6 +142,26 @@ public class LucasPeloi {
 
 ## ☕
 
+### 🏦 JavaBank
+
+Console banking system built to practice Object-Oriented Programming and business rules.
+
+- Customer registration with **CPF validation** and duplicate prevention
+- **Checking account** (overdraft limit and monthly withdrawal fee) and **savings account** (monthly yield)
+- Deposit, withdrawal, **transfer**, balance inquiry and statement
+- Reports: negative accounts and customer with the highest total balance
+- Concepts applied: abstract class, inheritance, polymorphism, interface, encapsulation, custom exceptions and `BigDecimal` for money
+
+<p>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white"/>
+<img src="https://img.shields.io/badge/OOP-00F79F?style=flat-square"/>
+</p>
+
+🔗 [View project](https://github.com/LucasPeloi/Java-Projects-Portfolio/tree/master/SistemaBancario)
+
+---
+
 ### Java Calculator
 
 A calculator developed to practice Java fundamentals, Object-Oriented Programming and clean code.
@@ -187,6 +207,7 @@ Projects developed during my Software Engineering degree involving software mode
 - Learning Spring Boot
 - Building REST APIs
 - Improving Java fundamentals
+- Evolving JavaBank (unit tests and data persistence)
 - Expanding my GitHub portfolio
 - Studying Software Architecture
 
